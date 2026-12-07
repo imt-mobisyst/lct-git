@@ -1,0 +1,3 @@
+[webpages]
+module = "lct-git"
+target = "../imt-mobisyst-site"

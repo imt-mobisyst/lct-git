@@ -1,0 +1,41 @@
+site_name: Lct. Git
+nav:
+  - MobiSyst <: '..'
+  - Intro: 'index.md'
+  - Introduction:
+    - Version Control?: tutos/vcs.md
+  - Git:
+    - Basics: tutos/basics.md
+    - Remote Repositories: tutos/remotes.md
+    - Merging: tutos/merge.md
+    - Useful Commands: tutos/commands.md
+    - Workflows: tutos/workflows.md
+    - Tips: tutos/tips.md
+  - Practice:
+    - Exercise 1: exos/exo1.md
+    - Exercise 2: exos/exo2.md
+  - Appendix:
+    - Webography: bib.md
+
+plugins:
+  - search
+
+# The 'MobiSyst' entry links to the parent site, outside of this documentation.
+validation:
+  nav:
+    not_found: info
+
+# Diagram sources stay in the repository but are not published.
+exclude_docs: |
+  *.excalidraw
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+
+theme:
+  name: readthedocs
+  collapse_navigation: True
+  titles_only: True
